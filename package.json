@@ -1,0 +1,32 @@
+{
+  "name": "express-learning",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ruzilya123/express-learning.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Ruzilya123/express-learning/issues"
+  },
+  "homepage": "https://github.com/Ruzilya123/express-learning#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-fileupload": "^1.5.2",
+    "mongoose": "^9.2.3",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "mongoose": "^9.2.3",
+    "nodemon": "^3.1.14"
+  }
+}
